@@ -30,5 +30,7 @@ In the context of blood cell counts, K/ul should be interpreted as thousands/mic
 ## try to create a bad recipe that will result in a log message
 use the required if predicate
   
-
-
+## time stamp modeling may not be exactly right 
+stamps are being used for datums, starts and ends are being used for processes
+the nature of OMOP drug_exposure and condition_occurrence are still unclear, but are being modeled as data to match our previous work with PDS
+additionally time/date modeling could be done multiple ways (OBI vs APOLLO)
