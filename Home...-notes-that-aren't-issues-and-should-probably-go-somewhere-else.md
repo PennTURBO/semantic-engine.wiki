@@ -34,3 +34,16 @@ use the required if predicate
 stamps are being used for datums, starts and ends are being used for processes
 the nature of OMOP drug_exposure and condition_occurrence are still unclear, but are being modeled as data to match our previous work with PDS
 additionally time/date modeling could be done multiple ways (OBI vs APOLLO)
+
+## previous style for provenance included JDBC DSN
+
+```Turtle
+drivetrain:ProcProvDatabaseAnnotation
+  a drivetrain:DatatypeConnectionRecipe ;
+  drivetrain:multiplicity drivetrain:1-1 ;
+  drivetrain:subject ontologies:TURBO_0010404 ;
+  drivetrain:predicate drivetrain:database ;
+  drivetrain:object "jdbc:postgresql://localhost:5432/syntheaomop_post_icbo?currentSchema=cdm_synthea10" ;
+.
+```
+
