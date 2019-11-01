@@ -27,4 +27,8 @@ In the context of blood cell counts, K/ul should be interpreted as thousands/mic
 |-----------------------------|-------------|------------|------------|------------|------------|---------------|-----|
 |3010813|LOINC|26464-8|Leukocytes [#/volume] in Blood|K/uL|Kelvin per microliter|8792|2|
 
+## try to create a bad recipe that will result in a log message
+use the required if predicate
+  
+
 
