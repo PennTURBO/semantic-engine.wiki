@@ -1,4 +1,6 @@
-loinc_rxnorm_snomed.brf.gz Imported successfully in 13m 59s. 
+## # _ is wildcard suffix for graph names
+
+## loinc_rxnorm_snomed.brf.gz Imported successfully in 13m 59s. 
 
 ## What drivetrain class "documents" Acorn classes and predicates?
 > RunDrivetrainProcess.validateGraphModelTerms()
