@@ -47,3 +47,7 @@ drivetrain:ProcProvDatabaseAnnotation
 .
 ```
 
+## parthood assumptions may cause under-instantiation
+
+- Are all measurements part of an Enc? NO.
+
