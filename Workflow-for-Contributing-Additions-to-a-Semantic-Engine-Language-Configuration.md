@@ -90,7 +90,7 @@ Some recipes will likely need to be added to the Graph Specification as well. As
 
 **Step 5: Build new Update Specification**
 
-For the Update Specification, we need to consider which triples may be considered optional, and which will be required, and encode that in the Update (using `:hasRequiredInput` or `:hasOptionalInput`. This is probably dependent on the original data source to some extent. We should think about whether any Optional Groups should be created (groups of multiple recipes that are all within a single optional block).
+For the Update Specification, we need to consider which triples may be considered optional, and which will be required, and encode that in the Update (using `:hasRequiredInput` or `:hasOptionalInput`). This is probably dependent on the original data source to some extent. We should think about whether any Optional Groups should be created (groups of multiple recipes that are all within a single optional block).
 
 ```
 :measurementUpdate a turbo:TURBO_0010354 ;
