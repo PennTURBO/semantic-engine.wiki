@@ -10,7 +10,7 @@ Review the current Graph Specification model and the Transformation Instruction 
 
 **Step 3: Create some toy shortcut and expanded triples as a reference**
 
-Review the fields that will be included from the data source and blueprint some simple shortcut and expanded triples. Make sure to include any relevant connections to elements already in the model. For example, let's say we want to tack on data about Measurements to Healthcare Encounters (`obo:OGMS_0000097`) that are already in the model:
+Review the fields that will be included from the data source and blueprint some simple shortcut and expanded triples. Make sure to include any relevant connections to elements already in the model. For example, let's say we want to tack on data about Measurements to Healthcare Encounters (`obo:OGMS_0000097`) and Homo Sapiens (`obo:NCBITaxon_9606) that are already in the model. Here, we reference the `:shortcutEncounter` because that is the URI that Carnival will have access to. We will then need to reference the connection from a `:shortcutEncounter` to an `obo:OGMS_0000097` and from an `obo:OGMS_0000097` to an `obo:NCBITaxon_9606`
 
 ```
 Shortcut triples:
@@ -104,7 +104,6 @@ For the Update Specification, we need to consider which triples may be considere
    :hasRequiredInput :shortcutMeasurementHasValue ;
    # input that was already available and necessary for connecting measurements to pre-existing elements
    :hasRequiredInput :shortcutEncounterToExpandedEncounter ;
-   :hasRequiredInput :shortcutHomoSapiensToExpandedHomoSapiens ;
    :hasRequiredInput :homoSapiensParticipatesInEncounter ;
    # output recipes that we create in the graph specification
    :hasOutput :MeasTypingRecipe ;
