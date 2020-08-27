@@ -1,1 +1,1 @@
-Welcome to the semantic-engine wiki!
+[Workflow Suggestions - August 2020](https://github.com/PennTURBO/semantic-engine/wiki/Workflow-for-Contributing-Additions-to-a-Semantic-Engine-Language-Configuration)
