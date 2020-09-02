@@ -120,7 +120,7 @@ Although I didn't show the output recipes in this document, these are all actual
 
 **Step 6: Debug**
 
-`run printQuery :measurementUpdate` from the SBT console. Make sure the query looks correct. Check the inputs in the WHERE clause (ensuring that optionals are in the right place, optional groups are in place, and the correct named graphs have been assigned to each triple). Check the outputs in the INSERT clause. Check the automatically generated Bind clause and make sure that an appropriate cardinality enforcer has been assigned for each new Instance.
+`run printQueryForUpdate :measurementUpdate` from the SBT console. Make sure the query looks correct. Check the inputs in the WHERE clause (ensuring that optionals are in the right place, optional groups are in place, and the correct named graphs have been assigned to each triple). Check the outputs in the INSERT clause. Check the automatically generated Bind clause and make sure that an appropriate cardinality enforcer has been assigned for each new Instance.
 
 `run debug :measurementUpdate` from SBT console. Check the graph database for examples of input and output data. Browse through the graph and make sure everything looks correct.
 
